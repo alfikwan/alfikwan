@@ -6,7 +6,6 @@
 
 Building useful software and thoughtful digital experiences through code, design and technology.
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-CEAD65?style=for-the-badge&labelColor=14213A)](https://github.com/alfikwan/alyf-portfolio)
 [![GitHub](https://img.shields.io/badge/GITHUB-alfikwan-CEAD65?style=for-the-badge&logo=github&logoColor=white&labelColor=14213A)](https://github.com/alfikwan)
 
 </div>
